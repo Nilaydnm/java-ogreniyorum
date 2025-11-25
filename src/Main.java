@@ -1,0 +1,11 @@
+public class Main {
+    public static void main(String[] args){
+        String mesaj= "bugün hava güzel";
+        System.out.println(mesaj);
+
+        System.out.println("eleman sayısı: "+mesaj.length());
+        System.out.println("5.eleman : "+mesaj.charAt(4));
+        System.out.println(mesaj.concat("yşsn"));
+
+    }
+}
